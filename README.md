@@ -11,6 +11,7 @@ A quiet nobody who refuses to be ordinary.
 The ones I'm building right now.
 
 🔍 [**mine-codex-needs**](https://github.com/GainAll/mine-codex-needs) - Mine your own Codex prompt history to find what's worth building. With evidence, not vibes.
+🎙️ [**class-teacher-voice-app**](https://github.com/GainAll/class-teacher-voice-app) - A voice assistant for new homeroom teachers: hold to talk, get practical advice from an experienced head teacher by voice. ASR + LLM + TTS, voice-friendly output.
 
 ## What I believe
 
