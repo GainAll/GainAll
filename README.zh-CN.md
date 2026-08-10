@@ -11,6 +11,7 @@
 我正在做的。
 
 🔍 [**mine-codex-needs**](https://github.com/GainAll/mine-codex-needs) - 挖掘你自己的 Codex 提示词历史，找到值得做的东西。靠证据，不靠感觉。
+🎙️ [**class-teacher-voice-app**](https://github.com/GainAll/class-teacher-voice-app) - 班主任语音智囊：按住说话，一个带过十几年班的老班主任用语音当面给你支招。ASR + LLM + TTS 全链路。
 
 ## What I believe
 
