@@ -20,4 +20,4 @@ The ones I'm building right now.
 
 One conviction, being proven in public:
 
-- **Skill-grade apps** · An idea used to become an app before it could reach people. Now, packaged as a skill and installed into an agent workbench (Trae / Codex / Claude Code), it is the product.
+- **A skill is the app** · An idea used to become an app before it could reach people. Now, packaged as a skill and installed into an agent workbench (Trae / Codex / Claude Code), it is the product.

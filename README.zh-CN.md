@@ -20,4 +20,4 @@
 
 一个正在被验证的判断：
 
-- **Skill 级应用** · 过去，一个想法要做成 App 才能到达用户；现在，把它封装成 Skill、装进智能体工作台（Trae / Codex / Claude Code），它就是产品。
+- **Skill 即应用** · 过去，一个想法要做成 App 才能到达用户；现在，把它封装成 Skill、装进智能体工作台（Trae / Codex / Claude Code），它就是产品。
