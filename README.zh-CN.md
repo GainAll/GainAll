@@ -14,10 +14,10 @@
 
 🎙️ [**班主任智囊**](https://github.com/GainAll/class-teacher-voice-app) - 刚当班主任，没人带、全靠自己扛？按住说话，一位带过十几年班的老班主任，用语音当面给你支招。
 
+🎧 **readcast**（暂定名 · 打磨中）- 把想读的书变成自己的播客：Skill 生成文稿与音频，GitHub Pages 免费托管，Apple Podcasts 输入一个 URL 即可订阅。零 UI，收听体验却是原生的。
+
 ## What I believe
 
 一个正在被验证的判断：
 
-- **服务即 Skill** · 过去，一个想法要做成 App 才能到达用户；现在，把它封装成 Skill、装进智能体工作台（Trae / Codex / Claude Code），它就是产品。App 交付功能，Skill 交付路径。
-- **播客是第一个证据** · 我曾想做一款 AI 播客 App，最后它以 Skill 的形态落地：文稿与音频由 Skill 生成，GitHub Pages 免费托管，在 Apple Podcasts 输入一个 URL 即可订阅。零 App、零服务器、零成本，收听体验却是原生的。
-- **交付链路，而不只是产品** · 一款 App 服务一群用户；一条封装好的链路，让每个想做的人拥有自己的版本。把每一步写进 Skill，下一个人从零到发布，只差几句自然语言。
+- **Skill 级应用** · 过去，一个想法要做成 App 才能到达用户；现在，把它封装成 Skill、装进智能体工作台（Trae / Codex / Claude Code），它就是产品。

@@ -14,10 +14,10 @@ The ones I'm building right now.
 
 🎙️ [**Class-Teacher Voice App**](https://github.com/GainAll/class-teacher-voice-app) - New homeroom teacher with no one to guide you? Hold to talk, an experienced head teacher gives you real advice, by voice.
 
+🎧 **readcast** *(tentative · in the making)* - Turn what you want to read into your own podcast: skill-generated scripts and audio, hosted free on GitHub Pages, subscribed with a single URL in Apple Podcasts. Zero UI — the experience is native.
+
 ## What I believe
 
 One conviction, being proven in public:
 
-- **Service as Skill** · An idea used to become an app before it could reach people. Now, packaged as a skill and installed into an agent workbench (Trae / Codex / Claude Code), it is the product. Apps deliver features; skills deliver the path.
-- **My podcast is the first proof** · I set out to build an AI podcast app. It landed as a skill: scripts and audio generated, hosted free on GitHub Pages, subscribed with a single URL in Apple Podcasts. Zero app, zero server, zero cost — and the experience is native.
-- **Ship the pipeline, not just the product** · An app serves its users; a packaged pipeline lets anyone have their own. Write every step into the skill, and the next person is a few sentences away from publishing.
+- **Skill-grade apps** · An idea used to become an app before it could reach people. Now, packaged as a skill and installed into an agent workbench (Trae / Codex / Claude Code), it is the product.
