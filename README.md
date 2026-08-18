@@ -16,5 +16,8 @@ The ones I'm building right now.
 
 ## What I believe
 
-- **Being comes before learning** · Existence drives me before learning does.
-- **Meaning is found in motion** · Meaning comes from doing, not thinking.
+One conviction, being proven in public:
+
+- **Service as Skill** · An idea used to become an app before it could reach people. Now, packaged as a skill and installed into an agent workbench (Trae / Codex / Claude Code), it is the product. Apps deliver features; skills deliver the path.
+- **My podcast is the first proof** · I set out to build an AI podcast app. It landed as a skill: scripts and audio generated, hosted free on GitHub Pages, subscribed with a single URL in Apple Podcasts. Zero app, zero server, zero cost — and the experience is native.
+- **Ship the pipeline, not just the product** · An app serves its users; a packaged pipeline lets anyone have their own. Write every step into the skill, and the next person is a few sentences away from publishing.
