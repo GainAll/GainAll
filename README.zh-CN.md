@@ -14,7 +14,7 @@
 
 🎙️ [**班主任智囊**](https://github.com/GainAll/class-teacher-voice-app) - 刚当班主任，没人带、全靠自己扛？按住说话，一位带过十几年班的老班主任，用语音当面给你支招。
 
-🎧 **readcast**（暂定名 · 打磨中）- 把想读的书变成自己的播客：Skill 生成文稿与音频，GitHub Pages 免费托管，Apple Podcasts 输入一个 URL 即可订阅。零 UI，收听体验却是原生的。
+🎧 [**readcast**](https://github.com/GainAll/podcast-feed)（暂定名 · 打磨中）- 把想读的书变成自己的播客：Skill 生成文稿与音频，GitHub Pages 免费托管，Apple Podcasts 输入一个 URL 即可订阅。零 UI，收听体验却是原生的。
 
 ## What I believe
 

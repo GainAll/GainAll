@@ -14,7 +14,7 @@ The ones I'm building right now.
 
 🎙️ [**Class-Teacher Voice App**](https://github.com/GainAll/class-teacher-voice-app) - New homeroom teacher with no one to guide you? Hold to talk, an experienced head teacher gives you real advice, by voice.
 
-🎧 **readcast** *(tentative · in the making)* - Turn what you want to read into your own podcast: skill-generated scripts and audio, hosted free on GitHub Pages, subscribed with a single URL in Apple Podcasts. Zero UI — the experience is native.
+🎧 [**readcast**](https://github.com/GainAll/podcast-feed) *(tentative · in the making)* - Turn what you want to read into your own podcast: skill-generated scripts and audio, hosted free on GitHub Pages, subscribed with a single URL in Apple Podcasts. Zero UI — the experience is native.
 
 ## What I believe
 
